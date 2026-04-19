@@ -114,6 +114,8 @@ mininet> pingall
 ```
 
 **Expected**: All 3 hosts reach each other (0% packet loss). After this, flow rules are installed on all switches and path records are populated.
+<img width="452" height="136" alt="image" src="https://github.com/user-attachments/assets/92dc22d0-a18f-4515-a176-93b2ba939ac7" />
+
 
 ### Scenario 2: Multi-hop Path Tracing (h1 → h3)
 
@@ -127,6 +129,7 @@ Query the trace:
 ```bash
 python3 query_paths.py --trace 10.0.0.1 10.0.0.3
 ```
+<img width="514" height="149" alt="image" src="https://github.com/user-attachments/assets/16e5ec35-be12-48d3-a9b0-26e0ec074faa" />
 
 ### Scenario 3: Throughput Measurement (iperf)
 
@@ -136,6 +139,7 @@ mininet> h1 iperf -c 10.0.0.3 -t 10
 ```
 
 **Expected**: Reports bandwidth ≈ 9–10 Mbps (limited by the 10 Mbps host link).
+<img width="720" height="321" alt="image" src="https://github.com/user-attachments/assets/7131cfd6-1a82-45ba-859e-9f6007613188" />
 
 ### Scenario 4: Flow Table Inspection
 
@@ -146,6 +150,11 @@ mininet> sh ovs-ofctl -O OpenFlow13 dump-flows s2
 ```
 
 **Expected**: Explicit match-action rules for each active flow (src_ip, dst_ip, in_port, actions=output:X).
+
+<img width="726" height="245" alt="image" src="https://github.com/user-attachments/assets/a430bfbf-52b2-4bde-a481-88c9471c1435" />
+<img width="725" height="380" alt="image" src="https://github.com/user-attachments/assets/fe28dbd1-c909-4819-89fc-85595d32ef1a" />
+<img width="729" height="301" alt="image" src="https://github.com/user-attachments/assets/460ace80-a6fa-46cb-b393-c84b7de28b3c" />
+
 
 ---
 
