@@ -236,11 +236,3 @@ sudo mn -c
 
 ---
 
-## References
-
-1. Mininet Overview — https://mininet.org/overview/
-2. Ryu SDN Framework — https://ryu.readthedocs.io/
-3. OpenFlow 1.3 Specification — https://opennetworking.org/wp-content/uploads/2014/10/openflow-spec-v1.3.0.pdf
-4. Ryu Simple Switch Example — https://github.com/faucetsdn/ryu/blob/master/ryu/app/simple_switch_13.py
-5. Mininet Walkthrough — https://mininet.org/walkthrough/
-6. OVS Flow Table — http://www.openvswitch.org/support/dist-docs/ovs-ofctl.8.txt
