@@ -155,7 +155,11 @@ mininet> sh ovs-ofctl -O OpenFlow13 dump-flows s2
 **Expected**: Explicit match-action rules for each active flow (src_ip, dst_ip, in_port, actions=output:X).
 
 <img width="726" height="245" alt="image" src="https://github.com/user-attachments/assets/a430bfbf-52b2-4bde-a481-88c9471c1435" />
+
+
 <img width="725" height="380" alt="image" src="https://github.com/user-attachments/assets/fe28dbd1-c909-4819-89fc-85595d32ef1a" />
+
+
 <img width="729" height="301" alt="image" src="https://github.com/user-attachments/assets/460ace80-a6fa-46cb-b393-c84b7de28b3c" />
 
 
